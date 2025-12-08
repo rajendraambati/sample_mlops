@@ -1,6 +1,7 @@
 from flask import Flask
 from fastapi import FastAPI
 app = Flask(__name__)
+print("FastAPI version:", FastAPI.__version__)
 
 @app.route('/')
 def home():
